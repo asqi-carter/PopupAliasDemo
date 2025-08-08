@@ -1,0 +1,26 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: BaseParam
+  Id: g=3abe342586603a3044eb5035a0a2be4d
+  Supertype: BaseObjectType
+  Children:
+  - Name: Min
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: Max
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: CurrentValue
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: UpdatedValue
+    Type: BaseDataVariableType
+    DataType: Int32
+  - Name: ParamName
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"0"}
+  - Name: Nom
+    Type: BaseDataVariableType
+    DataType: Int32
