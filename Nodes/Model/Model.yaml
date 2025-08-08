@@ -14,7 +14,7 @@ Children:
   - Name: CurrentValue
     Type: BaseDataVariableType
     DataType: Int32
-  - Name: UpdatedValue
+  - Name: Mod
     Type: BaseDataVariableType
     DataType: Int32
   - Name: ParamName

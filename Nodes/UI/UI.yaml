@@ -275,7 +275,7 @@ Children:
         Type: BaseDataVariableType
         DataType: Int32
         Value: 40
-      - Name: UpdatedValue
+      - Name: Mod
         Type: BaseDataVariableType
         DataType: Int32
       - Name: ParamName
@@ -289,18 +289,6 @@ Children:
     - Name: OpenDialog
       Type: Button
       Children:
-      - Name: ParamAlias
-        Type: Alias
-        DataType: NodeId
-        Children:
-        - Name: Kind
-          Type: PropertyType
-          DataType: NodeId
-          Value: "/Objects/PopupAliasDemo/Model/BaseParam"
-        - Name: DynamicLink
-          Type: DynamicLink
-          DataType: NodePath
-          Value: "../../BaseParamInstance@NodeId"
       - Name: MouseClickEventHandler1
         Type: EventHandler
         Children:
@@ -337,7 +325,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias/UpdatedValue@NodeId"
+                  Value: "../../../../../../BaseParamInstance/Mod@NodeId"
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Int32
@@ -381,7 +369,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias@Pointer"
+                  Value: "../../../../../../BaseParamInstance@NodeId"
               - Name: ParentItem
                 Type: BaseDataVariableType
                 DataType: NodeId
@@ -470,7 +458,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "../../../../RefParamAlias/UpdatedValue"
+              Value: "../../../../RefParamAlias/Mod"
       - Name: Nom
         Type: Rectangle
         Children:
@@ -592,7 +580,7 @@ Children:
         Type: BaseDataVariableType
         DataType: Int32
         Value: 4
-      - Name: UpdatedValue
+      - Name: Mod
         Type: BaseDataVariableType
         DataType: Int32
       - Name: ParamName
@@ -606,18 +594,6 @@ Children:
     - Name: OpenDialog
       Type: Button
       Children:
-      - Name: ParamAlias
-        Type: Alias
-        DataType: NodeId
-        Children:
-        - Name: Kind
-          Type: PropertyType
-          DataType: NodeId
-          Value: "/Objects/PopupAliasDemo/Model/BaseParam"
-        - Name: DynamicLink
-          Type: DynamicLink
-          DataType: NodePath
-          Value: "../../BaseParamInstance@NodeId"
       - Name: MouseClickEventHandler1
         Type: EventHandler
         Children:
@@ -654,7 +630,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias/UpdatedValue@NodeId"
+                  Value: "../../../../../../BaseParamInstance/Mod@NodeId"
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Int32
@@ -698,7 +674,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias@Pointer"
+                  Value: "../../../../../../BaseParamInstance@NodeId"
               - Name: ParentItem
                 Type: BaseDataVariableType
                 DataType: NodeId
@@ -787,7 +763,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "../../../../RefParamAlias/UpdatedValue"
+              Value: "../../../../RefParamAlias/Mod"
       - Name: Nom
         Type: Rectangle
         Children:
@@ -909,7 +885,7 @@ Children:
         Type: BaseDataVariableType
         DataType: Int32
         Value: 55
-      - Name: UpdatedValue
+      - Name: Mod
         Type: BaseDataVariableType
         DataType: Int32
       - Name: ParamName
@@ -923,18 +899,6 @@ Children:
     - Name: OpenDialog
       Type: Button
       Children:
-      - Name: ParamAlias
-        Type: Alias
-        DataType: NodeId
-        Children:
-        - Name: Kind
-          Type: PropertyType
-          DataType: NodeId
-          Value: "/Objects/PopupAliasDemo/Model/BaseParam"
-        - Name: DynamicLink
-          Type: DynamicLink
-          DataType: NodePath
-          Value: "../../BaseParamInstance@NodeId"
       - Name: MouseClickEventHandler1
         Type: EventHandler
         Children:
@@ -971,7 +935,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias/UpdatedValue@NodeId"
+                  Value: "../../../../../../BaseParamInstance/Mod@NodeId"
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Int32
@@ -1015,7 +979,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias@Pointer"
+                  Value: "../../../../../../BaseParamInstance@NodeId"
               - Name: ParentItem
                 Type: BaseDataVariableType
                 DataType: NodeId
@@ -1104,7 +1068,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "../../../../RefParamAlias/UpdatedValue"
+              Value: "../../../../RefParamAlias/Mod"
       - Name: Nom
         Type: Rectangle
         Children:
@@ -1223,7 +1187,7 @@ Children:
       - Name: CurrentValue
         Type: BaseDataVariableType
         DataType: Int32
-      - Name: UpdatedValue
+      - Name: Mod
         Type: BaseDataVariableType
         DataType: Int32
       - Name: ParamName
@@ -1236,18 +1200,6 @@ Children:
     - Name: OpenDialog
       Type: Button
       Children:
-      - Name: ParamAlias
-        Type: Alias
-        DataType: NodeId
-        Children:
-        - Name: Kind
-          Type: PropertyType
-          DataType: NodeId
-          Value: "/Objects/PopupAliasDemo/Model/BaseParam"
-        - Name: DynamicLink
-          Type: DynamicLink
-          DataType: NodePath
-          Value: "../../BaseParamInstance@NodeId"
       - Name: MouseClickEventHandler1
         Type: EventHandler
         Children:
@@ -1284,7 +1236,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias/UpdatedValue@NodeId"
+                  Value: "../../../../../../BaseParamInstance/Mod@NodeId"
               - Name: Value
                 Type: BaseDataVariableType
                 DataType: Int32
@@ -1328,7 +1280,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../ParamAlias@Pointer"
+                  Value: "../../../../../../BaseParamInstance@NodeId"
               - Name: ParentItem
                 Type: BaseDataVariableType
                 DataType: NodeId
@@ -1417,7 +1369,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "../../../../RefParamAlias/UpdatedValue"
+              Value: "../../../../RefParamAlias/Mod"
       - Name: Nom
         Type: Rectangle
         Children:

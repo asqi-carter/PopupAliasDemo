@@ -268,7 +268,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../../../ParamAlias/UpdatedValue"
+                  Value: "../../../../../../../ParamAlias/Mod"
           - Name: HorizontalAlignment
             Type: BaseVariableType
             DataType: HorizontalAlignment
@@ -339,7 +339,7 @@ Children:
                 - Name: DynamicLink
                   Type: DynamicLink
                   DataType: NodePath
-                  Value: "../../../../../../../ParamAlias/CurrentValue"
+                  Value: "../../../../../../../ParamAlias/Nom"
           - Name: HorizontalAlignment
             Type: BaseVariableType
             DataType: HorizontalAlignment
@@ -538,7 +538,7 @@ Children:
             - Name: DynamicLink
               Type: DynamicLink
               DataType: NodePath
-              Value: "../../../../../ParamAlias/UpdatedValue"
+              Value: "../../../../../ParamAlias/Mod"
               Children:
               - Name: Mode
                 Type: BaseVariableType
@@ -686,7 +686,7 @@ Children:
                     - Name: DynamicLink
                       Type: DynamicLink
                       DataType: NodePath
-                      Value: "../../../../../../../../../ParamAlias/UpdatedValue"
+                      Value: "../../../../../../../../../ParamAlias/Mod"
                   - Name: ArrayIndex
                     Type: BaseDataVariableType
                     DataType: UInt32
@@ -1017,7 +1017,7 @@ Children:
           - Name: DynamicLink
             Type: DynamicLink
             DataType: NodePath
-            Value: "../../../../RefParamAlias/UpdatedValue"
+            Value: "../../../../RefParamAlias/Mod"
             Children:
             - Name: Mode
               Type: BaseVariableType
@@ -1457,7 +1457,7 @@ Children:
     - Name: CurrentValue
       Type: BaseDataVariableType
       DataType: Int32
-    - Name: UpdatedValue
+    - Name: Mod
       Type: BaseDataVariableType
       DataType: Int32
     - Name: ParamName
@@ -1490,24 +1490,6 @@ Children:
       DataType: Size
       ModellingRule: Optional
       Value: 10.0
-    - Name: ParamAlias
-      Type: Alias
-      DataType: NodeId
-      Children:
-      - Name: Kind
-        Type: PropertyType
-        DataType: NodeId
-        Value: "/Objects/PopupAliasDemo/Model/BaseParam"
-      - Name: DynamicLink
-        Type: DynamicLink
-        DataType: NodePath
-        Value: "../../BaseParamInstance@NodeId"
-        Children:
-        - Name: Mode
-          Type: BaseVariableType
-          DataType: DynamicLinkMode
-          ModellingRule: Optional
-          Value: 2
     - Name: MouseClickEventHandler1
       Type: EventHandler
       Children:
@@ -1545,7 +1527,7 @@ Children:
               - Name: DynamicLink
                 Type: DynamicLink
                 DataType: NodePath
-                Value: "../../../../../ParamAlias/UpdatedValue@NodeId"
+                Value: "../../../../../../BaseParamInstance/Mod@NodeId"
             - Name: Value
               Type: BaseDataVariableType
               DataType: Int32
@@ -1593,7 +1575,7 @@ Children:
               - Name: DynamicLink
                 Type: DynamicLink
                 DataType: NodePath
-                Value: "../../../../../ParamAlias@Pointer"
+                Value: "../../../../../../BaseParamInstance@NodeId"
             - Name: ParentItem
               Type: BaseDataVariableType
               DataType: NodeId
